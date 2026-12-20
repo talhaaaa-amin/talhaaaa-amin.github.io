@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>M. Talha Amin | Computer Science Portfolio</title>
+    <title>Muhammad Talha Amin | Software Engineer</title>
+    <meta name="description" content="Muhammad Talha Amin is an Associate Software Engineer focused on backend systems and applied AI.">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -12,8 +13,8 @@
     <!-- Navigation -->
     <nav id="navbar">
         <div class="container">
-            <a href="#" class="logo">M. Talha Amin</a>
-            <ul>
+            <a href="#home" class="logo">Muhammad Talha Amin</a>
+            <ul id="primary-nav">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -21,9 +22,9 @@
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-            <div class="menu-btn">
+            <button class="menu-btn" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-nav">
                 <i class="fas fa-bars"></i>
-            </div>
+            </button>
         </div>
     </nav>
 
@@ -31,18 +32,17 @@
     <section id="home" class="hero">
         <div class="container">
             <div class="hero-content">
-                <h1>Hi, I'm <span class="highlight">M. Talha Amin</span></h1>
-                <h2>Computer Science Undergraduate</h2>
-                <p>Specializing in Android & Web Development | Passionate about building scalable, efficient solutions</p>
+                <h1>Hi, I'm <span class="highlight">Muhammad Talha Amin</span></h1>
+                <h2>Associate Software Engineer</h2>
+                <p>I build backend software and practical AI-powered applications, with experience across enterprise Java services, web development, and computer-vision projects.</p>
                 <div class="hero-btns">
                     <a href="#projects" class="btn">View My Work</a>
                     <a href="#contact" class="btn btn-outline">Contact Me</a>
                 </div>
             </div>
             <div class="social-links">
-                <a href="https://github.com/talhaaaa-amin" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://linkedin.com/in/talha-amin-318754346" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="mailto:amintalha61@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="https://github.com/talhaaaa-amin" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/talha-amin-318754346/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
         </div>
     </section>
@@ -53,19 +53,14 @@
             <h2 class="section-title">About Me</h2>
             <div class="about-content">
                 <div class="about-text">
-                    <p>Computer Science undergraduate (Class of 2026) with strong proficiency in C++, C, and JavaScript. Specializing in Android (React Native and Kotlin) and web development, I excel in data structures, algorithm design, and object-oriented programming to build scalable, efficient solutions.</p>
-                    <p>Passionate about technology and innovation, I am eager to tackle challenging projects and contribute to impactful digital solutions that make a difference.</p>
+                    <p>I am a Computer Science graduate from FAST-NUCES, Lahore, and an Associate Software Engineer at i2c. My professional experience is centered on understanding and debugging enterprise Java services, tracing application behaviour across layers, and investigating SQL-backed systems.</p>
+                    <p>Alongside backend engineering, I build applied AI and mobile projects. I enjoy following a problem from the user workflow through the API and data layer, then validating the result with evidence rather than assumptions.</p>
                     <div class="education">
                         <h3>Education</h3>
                         <div class="edu-item">
                             <h4>FAST NUCES</h4>
-                            <p>Bachelors of Science in Computer Science</p>
-                            <p>Aug 2022 – Present | Lahore, Pakistan</p>
-                        </div>
-                        <div class="edu-item">
-                            <h4>Fazala Intermediate College</h4>
-                            <p>Intermediate in Computer Science</p>
-                            <p>Aug 2018 – May 2020 | Lahore, Pakistan</p>
+                            <p>Bachelor of Science in Computer Science</p>
+                            <p>2022–2026 | Lahore, Pakistan</p>
                         </div>
                     </div>
                 </div>
@@ -85,30 +80,31 @@
                 <div class="skill-category">
                     <h3>Languages</h3>
                     <ul>
-                        <li><i class="fas fa-check"></i> JavaScript</li>
-                        <li><i class="fas fa-check"></i> Python</li>
-                        <li><i class="fas fa-check"></i> C/C++</li>
                         <li><i class="fas fa-check"></i> Java</li>
-                        <li><i class="fas fa-check"></i> Kotlin</li>
-                        <li><i class="fas fa-check"></i> SQL/SQLite</li>
-                        <li><i class="fas fa-check"></i> HTML/CSS</li>
-                        <li><i class="fas fa-check"></i> XML</li>
+                        <li><i class="fas fa-check"></i> TypeScript / JavaScript</li>
+                        <li><i class="fas fa-check"></i> Python</li>
+                        <li><i class="fas fa-check"></i> SQL</li>
+                        <li><i class="fas fa-check"></i> Swift</li>
+                        <li><i class="fas fa-check"></i> Dart</li>
                     </ul>
                 </div>
                 <div class="skill-category">
                     <h3>Frameworks & Libraries</h3>
                     <ul>
-                        <li><i class="fas fa-check"></i> React Native</li>
-                        <li><i class="fas fa-check"></i> ASP.NET</li>
-                        <li><i class="fas fa-check"></i> Firebase</li>
+                        <li><i class="fas fa-check"></i> Spring Boot</li>
+                        <li><i class="fas fa-check"></i> React / Express</li>
+                        <li><i class="fas fa-check"></i> FastAPI</li>
+                        <li><i class="fas fa-check"></i> Flutter / SwiftUI</li>
+                        <li><i class="fas fa-check"></i> OpenCV / MediaPipe</li>
                     </ul>
                 </div>
                 <div class="skill-category">
                     <h3>Developer Tools</h3>
                     <ul>
-                        <li><i class="fas fa-check"></i> Android Studio</li>
-                        <li><i class="fas fa-check"></i> Visual Studio Code</li>
-                        <li><i class="fas fa-check"></i> Git/GitHub</li>
+                        <li><i class="fas fa-check"></i> Git / GitHub</li>
+                        <li><i class="fas fa-check"></i> Maven</li>
+                        <li><i class="fas fa-check"></i> Informix SQL</li>
+                        <li><i class="fas fa-check"></i> Qdrant / Ollama</li>
                     </ul>
                 </div>
             </div>
@@ -122,13 +118,14 @@
             <div class="timeline-item">
                 <div class="timeline-content">
                     <div class="timeline-header">
-                        <h3>Future Fusion, Lahore</h3>
-                        <div class="timeline-date">July 2024 – Aug 2024</div>
+                        <h3>i2c</h3>
+                        <div class="timeline-date">Current</div>
                     </div>
-                    <h4>Internship</h4>
+                    <h4>Associate Software Engineer</h4>
                     <ul>
-                        <li>Developed Android applications while demonstrating strong technical skills and problem-solving abilities.</li>
-                        <li>Contributed to projects with a focus on delivering efficient, user-friendly mobile solutions.</li>
+                        <li>Investigate Java enterprise-service behaviour by tracing requests through application layers.</li>
+                        <li>Analyse SQL-backed configuration and application data to validate debugging findings.</li>
+                        <li>Review query behaviour and ETL performance while checking that results remain correct.</li>
                     </ul>
                 </div>
             </div>
@@ -148,17 +145,18 @@
                         <div class="img-placeholder" style="background-color: #4a6fa5;"></div>
                     </div>
                     <div class="project-info">
-                        <h3>Care At Home – Android App</h3>
-                        <p class="project-date">July 2025</p>
+                        <h3><a href="https://github.com/talhaaaa-amin/LegalMind" target="_blank" rel="noopener noreferrer">LegalMind</a></h3>
+                        <p class="project-date">Applied AI prototype</p>
                         <ul>
-                            <li>Built an Android app using Kotlin, Firebase, and XML with tailored interfaces for caregivers and clients.</li>
-                            <li>Implemented search with filters, real-time chat, profiles, bookings, and Firebase authentication.</li>
-                            <li>Utilized Firebase Realtime Database for live data syncing and smooth user interactions.</li>
+                            <li>Built a lawyer-focused workspace for PDF ingestion, semantic retrieval, and answers grounded in source passages.</li>
+                            <li>Connected a React/TypeScript web app and Express API to a Python RAG service using Qdrant and Ollama.</li>
+                            <li>Preserved document and physical-page citations so users can inspect retrieved evidence.</li>
                         </ul>
                         <div class="project-tech">
-                            <span>Kotlin</span>
-                            <span>Firebase</span>
-                            <span>XML</span>
+                            <span>React</span>
+                            <span>TypeScript</span>
+                            <span>Python</span>
+                            <span>Qdrant</span>
                         </div>
                     </div>
                 </div>
@@ -167,16 +165,16 @@
                         <div class="img-placeholder" style="background-color: #6a4a5a;"></div>
                     </div>
                     <div class="project-info">
-                        <h3>Attendance and Leave Management System</h3>
-                        <p class="project-date">Mar 2024 – June 2024</p>
+                        <h3>AI FitMate — Computer Vision Coaching</h3>
+                        <p class="project-date">Applied computer-vision prototype</p>
                         <ul>
-                            <li>Developed a C++ application with a complete user interface, using BOOST to manage system state.</li>
-                            <li>Applied Design Patterns and SOLID Principles to ensure a robust, maintainable, and scalable architecture.</li>
+                            <li>Built a mobile fitness-coaching prototype that analyses exercise movement from pose landmarks.</li>
+                            <li>Implemented exercise-specific repetition tracking and form feedback for four movements.</li>
                         </ul>
                         <div class="project-tech">
-                            <span>C++</span>
-                            <span>BOOST</span>
-                            <span>OOP</span>
+                            <span>Flutter</span>
+                            <span>OpenCV</span>
+                            <span>MediaPipe Pose</span>
                         </div>
                     </div>
                 </div>
@@ -185,14 +183,17 @@
                         <div class="img-placeholder" style="background-color: #4a6f5a;"></div>
                     </div>
                     <div class="project-info">
-                        <h3>Catch Alphabets – Assembly Game</h3>
-                        <p class="project-date">July 2023</p>
+                        <h3>BeeTwin — Predictive Hive Monitoring</h3>
+                        <p class="project-date">Applied ML / IoT prototype</p>
                         <ul>
-                            <li>Created an educational game using Intel 8086 Assembly Language, executed via DOSBox emulator.</li>
+                            <li>Explored a digital-twin beehive dashboard combining a 3D hive model, sensor-oriented inputs, and risk predictions.</li>
+                            <li>Prototyped prediction and recommendation workflows with Random Forest and XGBoost; some sensor values were simulated.</li>
                         </ul>
                         <div class="project-tech">
-                            <span>Assembly</span>
-                            <span>DOSBox</span>
+                            <span>Flutter</span>
+                            <span>Python</span>
+                            <span>Random Forest</span>
+                            <span>XGBoost</span>
                         </div>
                     </div>
                 </div>
@@ -203,12 +204,11 @@
     <!-- Certifications Section -->
     <section id="certifications" class="section">
         <div class="container">
-            <h2 class="section-title">Achievements</h2>
+            <h2 class="section-title">How I Work</h2>
             <div class="certifications-container">
                 <div class="certification-item">
-                    <h3>Dean's List</h3>
-                    <p>5th Semester</p>
-                    <p>Recognized for consistent academic performance throughout the term.</p>
+                    <h3>Evidence-led engineering</h3>
+                    <p>I trace the full request and data flow, distinguish confirmed facts from hypotheses, and validate changes with focused checks.</p>
                 </div>
             </div>
         </div>
@@ -217,41 +217,22 @@
     <!-- Contact Section -->
     <section id="contact" class="section bg-light">
         <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
+            <h2 class="section-title">Connect</h2>
             <div class="contact-content">
                 <div class="contact-info">
                     <div class="info-item">
-                        <i class="fas fa-envelope"></i>
-                        <p>amintalha61@gmail.com</p>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-phone"></i>
-                        <p>+92 3257836041</p>
-                    </div>
-                    <div class="info-item">
                         <i class="fab fa-github"></i>
-                        <p>github.com/talhaaaa-amin</p>
+                        <p><a href="https://github.com/talhaaaa-amin">GitHub profile</a></p>
                     </div>
                     <div class="info-item">
                         <i class="fab fa-linkedin"></i>
-                        <p>linkedin.com/in/talha-amin-318754346</p>
+                        <p><a href="https://www.linkedin.com/in/talha-amin-318754346/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a></p>
                     </div>
                 </div>
-                <form class="contact-form">
-                    <div class="form-group">
-                        <input type="text" placeholder="Your Name" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" placeholder="Your Email" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="text" placeholder="Subject">
-                    </div>
-                    <div class="form-group">
-                        <textarea placeholder="Your Message" required></textarea>
-                    </div>
-                    <button type="submit" class="btn">Send Message</button>
-                </form>
+                <div class="contact-form">
+                    <p>Have a software engineering opportunity or a project in mind?</p>
+                    <a class="btn" href="https://www.linkedin.com/in/talha-amin-318754346/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+                </div>
             </div>
         </div>
     </section>
@@ -259,11 +240,10 @@
     <!-- Footer -->
     <footer>
         <div class="container">
-            <p>&copy; 2024 M. Talha Amin. All rights reserved.</p>
+            <p>&copy; <span id="current-year"></span> Muhammad Talha Amin.</p>
             <div class="social-links">
-                <a href="https://github.com/talhaaaa-amin" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://linkedin.com/in/talha-amin-318754346" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="mailto:amintalha61@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="https://github.com/talhaaaa-amin" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/talha-amin-318754346/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
             </div>
         </div>
     </footer>
