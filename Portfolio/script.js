@@ -1,38 +1,32 @@
-// Mobile menu toggle
-document.querySelector('.menu-btn').addEventListener('click', function() {
-    document.querySelector('#navbar ul').classList.toggle('active');
+const menuButton = document.querySelector('.menu-btn');
+const navigation = document.querySelector('#navbar ul');
+
+menuButton?.addEventListener('click', () => {
+    const isOpen = navigation?.classList.toggle('active') ?? false;
+    menuButton.setAttribute('aria-expanded', String(isOpen));
 });
 
-// Smooth scrolling for navigation links
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function(e) {
-        e.preventDefault();
-        
-        document.querySelector(this.getAttribute('href')).scrollIntoView({
-            behavior: 'smooth'
-        });
-        
-        // Close mobile menu if open
-        document.querySelector('#navbar ul').classList.remove('active');
+document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+    anchor.addEventListener('click', (event) => {
+        const targetId = anchor.getAttribute('href');
+        const target = targetId ? document.querySelector(targetId) : null;
+        if (!target) return;
+
+        event.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth' });
+        navigation?.classList.remove('active');
+        menuButton?.setAttribute('aria-expanded', 'false');
     });
 });
 
-// Sticky navbar on scroll
-window.addEventListener('scroll', function() {
+window.addEventListener('scroll', () => {
     const navbar = document.getElementById('navbar');
-    if (window.scrollY > 100) {
-        navbar.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.1)';
-    } else {
-        navbar.style.boxShadow = 'none';
+    if (navbar) {
+        navbar.style.boxShadow = window.scrollY > 100
+            ? '0 2px 10px rgba(0, 0, 0, 0.1)'
+            : 'none';
     }
 });
 
-// Form submission
-const contactForm = document.querySelector('.contact-form');
-if (contactForm) {
-    contactForm.addEventListener('submit', function(e) {
-        e.preventDefault();
-        alert('Thank you for your message! I will get back to you soon.');
-        this.reset();
-    });
-}
+const currentYear = document.getElementById('current-year');
+if (currentYear) currentYear.textContent = String(new Date().getFullYear());
