@@ -1,19 +1,38 @@
 # Muhammad Talha Amin — Portfolio
 
-Static portfolio site source, maintained in [`Portfolio/`](Portfolio/).
-The repository root contains a redirect to this page for the account-level
-GitHub Pages URL when Pages is enabled from the branch root.
+The portfolio app lives in [`Portfolio/`](Portfolio/) and is built with React,
+TypeScript, Tailwind CSS v4, Motion, GSAP/ScrollTrigger, and Lenis. The root
+`index.html` redirects to `/Portfolio/`; keep that route and the Vite base path
+in sync when changing deployment configuration.
 
-## Preview locally
-
-From the repository root, run:
+## Local development
 
 ```bash
-python3 -m http.server 8000 --directory Portfolio
+npm install
+npm run dev
 ```
 
-Then open `http://localhost:8000`.
+Open the `/Portfolio/` path shown by Vite. To create and inspect a production
+build:
 
-The GitHub repository homepage setting is managed separately from these
-source files. Once the branch is published and GitHub Pages is enabled,
-use `https://talhaaaa-amin.github.io/` as the portfolio URL.
+```bash
+npm run build
+python3 -m http.server 8000 --directory dist
+```
+
+The build produces both the root redirect and the app at `dist/Portfolio/`.
+Vercel should build from the repository root and use `dist` as its output
+directory.
+
+## Project demo links
+
+Verified live links are maintained in
+[`Portfolio/src/data/projects.ts`](Portfolio/src/data/projects.ts):
+
+- LegalMind: `https://legalmindwebproj.vercel.app/`
+- AI FitMate browser preview: `https://talhaaaa-amin.github.io/FYP_AI_FIT_MATE/`
+
+AI FitMate does not currently have a verified Vercel deployment, and BeeTwin
+does not have a verified public demo or repository link. Add those URLs only
+after the corresponding deployments are available; the portfolio warns about
+missing Vercel project links during development.
